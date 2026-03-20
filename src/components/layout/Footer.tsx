@@ -1,7 +1,6 @@
-import React from 'react';
 import { mockData } from '../../data/mockData';
 
-const Footer: React.FC = () => {
+const Footer = () => {
   return (
     <footer className="w-full py-16 border-t border-outline-variant/10 bg-surface-container-lowest">
       <div className="flex flex-col md:flex-row justify-between items-center px-12 w-full max-w-screen-2xl mx-auto gap-8">

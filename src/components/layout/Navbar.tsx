@@ -1,4 +1,3 @@
-import React from 'react';
 import { cn } from '../../lib/utils';
 import { mockData } from '../../data/mockData';
 
@@ -6,7 +5,7 @@ interface NavbarProps {
   currentPage: string;
 }
 
-const Navbar: React.FC<NavbarProps> = ({ currentPage }) => {
+const Navbar = ({ currentPage }: NavbarProps) => {
   return (
     <nav className="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-xl border-b border-outline-variant/10">
       <div className="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">

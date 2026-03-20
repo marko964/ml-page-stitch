@@ -1,10 +1,9 @@
-import React from 'react';
 import { cn } from './lib/utils';
 import { mockData } from './data/mockData';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 
-const Hero: React.FC = () => {
+const Hero = () => {
   const { hero } = mockData.home;
   return (
     <section className="relative h-screen min-h-[700px] flex flex-col items-center justify-center overflow-hidden">
@@ -35,7 +34,7 @@ const Hero: React.FC = () => {
   );
 };
 
-const Process: React.FC = () => {
+const Process = () => {
   const { process } = mockData.home;
   return (
     <section className="py-32 px-8 bg-surface-container-lowest relative overflow-hidden">
@@ -67,7 +66,7 @@ const Process: React.FC = () => {
   );
 };
 
-const Benefits: React.FC = () => {
+const Benefits = () => {
   const { benefits } = mockData.home;
   return (
     <section className="py-32 px-8 bg-background relative overflow-hidden">
@@ -110,7 +109,7 @@ const Benefits: React.FC = () => {
   );
 };
 
-const CTA: React.FC = () => {
+const CTA = () => {
   const { cta } = mockData.home;
   return (
     <section className="py-32 bg-background border-t border-outline-variant/10 relative overflow-hidden" id="kontakt">

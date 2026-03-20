@@ -1,5 +1,3 @@
-import React from 'react';
-import { cn } from './lib/utils';
 import { mockData } from './data/mockData';
 
 import Navbar from './components/layout/Navbar';
