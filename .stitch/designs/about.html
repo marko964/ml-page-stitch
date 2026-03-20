@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="de"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700;800&amp;family=JetBrains+Mono:wght@400;700&amp;family=Space+Grotesk:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#e2e2e2",
+              "on-primary-container": "#636565",
+              "on-primary": "#2f3131",
+              "primary-fixed-dim": "#c6c6c7",
+              "on-primary-fixed-variant": "#454747",
+              "on-background": "#e5e2e1",
+              "tertiary-fixed-dim": "#c8c6c5",
+              "on-surface": "#e5e2e1",
+              "tertiary-container": "#e5e2e1",
+              "on-tertiary-fixed": "#1c1b1b",
+              "tertiary": "#ffffff",
+              "on-tertiary": "#313030",
+              "primary-fixed": "#e2e2e2",
+              "on-surface-variant": "#c4c7c8",
+              "on-error": "#690005",
+              "surface-container-lowest": "#0e0e0e",
+              "on-secondary": "#2f3131",
+              "on-error-container": "#ffdad6",
+              "on-tertiary-container": "#656464",
+              "error-container": "#93000a",
+              "background": "#141313",
+              "surface-tint": "#c6c6c7",
+              "tertiary-fixed": "#e5e2e1",
+              "on-primary-fixed": "#1a1c1c",
+              "inverse-primary": "#5d5f5f",
+              "on-secondary-fixed": "#1a1c1c",
+              "on-secondary-container": "#b8b8b8",
+              "surface-variant": "#353434",
+              "inverse-surface": "#e5e2e1",
+              "surface-container-high": "#2a2a2a",
+              "outline": "#8e9192",
+              "on-tertiary-fixed-variant": "#474746",
+              "secondary-fixed-dim": "#c6c6c6",
+              "surface-dim": "#141313",
+              "secondary-container": "#484949",
+              "error": "#ffb4ab",
+              "surface-container-highest": "#353434",
+              "primary": "#ffffff",
+              "outline-variant": "#444748",
+              "secondary-fixed": "#e3e2e2",
+              "surface-container": "#201f1f",
+              "surface-bright": "#3a3939",
+              "on-secondary-fixed-variant": "#464747",
+              "inverse-on-surface": "#313030",
+              "surface": "#141313",
+              "surface-container-low": "#1c1b1b",
+              "secondary": "#c6c6c6"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Manrope"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #141313;
+            color: #e5e2e1;
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-neutral-950/80 backdrop-blur-xl">
+<div class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black tracking-tighter text-white">ML-Solutions</div>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-neutral-400 font-medium hover:text-white transition-colors" href="#">Leistungen</a>
+<a class="text-white font-bold border-b-2 border-white pb-1" href="#">Über mich</a>
+<a class="text-neutral-400 font-medium hover:text-white transition-colors" href="#">FAQ</a>
+<a class="text-neutral-400 font-medium hover:text-white transition-colors" href="#">Kontakt</a>
+</div>
+<button class="bg-primary text-on-primary font-['Manrope'] font-bold px-6 py-2 rounded-full hover:opacity-80 transition-all active:scale-95 duration-200">
+                Projekt starten
+            </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section: The Architectural Profile -->
+<section class="relative pt-40 pb-24 md:pt-56 md:pb-32 overflow-hidden px-8">
+<div class="max-w-screen-2xl mx-auto flex flex-col md:flex-row gap-16 items-start">
+<div class="w-full md:w-1/2">
+<span class="font-['Space_Grotesk'] text-secondary uppercase tracking-[0.3em] text-xs mb-6 block">The Architect of Digital Solutions</span>
+<h1 class="text-5xl md:text-8xl font-black tracking-tighter text-white leading-[0.9] mb-8">
+                        Innovator.<br/>Entwickler.<br/>Stratege.
+                    </h1>
+<p class="text-xl text-secondary max-w-lg leading-relaxed font-light">
+                        Ich unterstütze Unternehmen dabei, das volle Potenzial digitaler Technologien auszuschöpfen – von präzisem Webdesign bis hin zu hocheffizienter KI-Automatisierung.
+                    </p>
+</div>
+<div class="w-full md:w-1/2 relative">
+<div class="aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-low grayscale hover:grayscale-0 transition-all duration-700">
+<img alt="Portrait von Marc Lehmann" class="w-full h-full object-cover" data-alt="Professional portrait of a focused tech entrepreneur in dark studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1Mw9GZ6G8q6EP9IiPmkTV5JvIkUOG8y-nl4sTH7bzOKEor42ZQMKCIqVPUBSoRRY7eYPvOIKpeNUybOsb0oExLgdKW5dprXkaB9OmOg1WdifPGaX6XFRf2jkw-vkUYopcaw0mKMTdnRr9SAAo3Xox5wjPYfwM5F7i-xwFCSwB5A8yM9P5_sJePfdfHzNF701RyxX26BM78SaQocdr_uz0wi4YP-Sevb2QjD4LjrJVkaYIum6vWMYPLSVCF2UpBKkWHbohWYHAyA"/>
+</div>
+<!-- Technical Meta Label -->
+<div class="absolute -bottom-6 -left-6 bg-surface-container-high p-6 rounded-lg hidden md:block border border-outline-variant/10">
+<p class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest text-secondary mb-1">Status</p>
+<p class="font-['JetBrains_Mono'] text-sm text-primary">System Online / Ready for Projects</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Expertise Section: Bento Grid Layout -->
+<section class="py-24 px-8 bg-surface-container-lowest">
+<div class="max-w-screen-2xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-xl">
+<h2 class="text-4xl font-bold tracking-tight text-white mb-4">Kernkompetenzen</h2>
+<p class="text-secondary">Präzision in jeder Zeile Code und strategisches Denken für messbare Ergebnisse im digitalen Raum.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Web Design Card -->
+<div class="bg-surface-container p-10 rounded-lg flex flex-col justify-between group transition-all duration-500 hover:bg-surface-container-high">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary mb-8 block" data-icon="web">web</span>
+<h3 class="text-2xl font-bold text-white mb-4">Web Design &amp; Entwicklung</h3>
+<p class="text-secondary font-light leading-relaxed">Ästhetik trifft auf Performance. Ich entwickle moderne Interfaces mit Fokus auf UX/UI und technischer Exzellenz.</p>
+</div>
+<div class="mt-12">
+<ul class="font-['JetBrains_Mono'] text-xs space-y-2 text-primary/60">
+<li>01 NEXT.JS / REACT</li>
+<li>02 TAILWIND ARCHITECTURE</li>
+<li>03 HEADLESS CMS</li>
+</ul>
+</div>
+</div>
+<!-- AI Card -->
+<div class="bg-surface-container p-10 rounded-lg flex flex-col justify-between group transition-all duration-500 hover:bg-surface-container-high">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary mb-8 block" data-icon="memory">memory</span>
+<h3 class="text-2xl font-bold text-white mb-4">AI Integration</h3>
+<p class="text-secondary font-light leading-relaxed">Künstliche Intelligenz nahtlos in Geschäftsprozesse integrieren, um Wettbewerbsvorteile zu sichern.</p>
+</div>
+<div class="mt-12">
+<ul class="font-['JetBrains_Mono'] text-xs space-y-2 text-primary/60">
+<li>01 LLM IMPLEMENTATION</li>
+<li>02 RAG PIPELINES</li>
+<li>03 CUSTOM AI AGENTS</li>
+</ul>
+</div>
+</div>
+<!-- Automation Card -->
+<div class="bg-surface-container p-10 rounded-lg flex flex-col justify-between group transition-all duration-500 hover:bg-surface-container-high">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary mb-8 block" data-icon="precision_manufacturing">precision_manufacturing</span>
+<h3 class="text-2xl font-bold text-white mb-4">Workflow Automation</h3>
+<p class="text-secondary font-light leading-relaxed">Eliminierung repetitiver Aufgaben durch intelligente Vernetzung Ihrer Software-Infrastruktur.</p>
+</div>
+<div class="mt-12">
+<ul class="font-['JetBrains_Mono'] text-xs space-y-2 text-primary/60">
+<li>01 API ORCHESTRATION</li>
+<li>02 MAKE.COM / ZAPIER</li>
+<li>03 CUSTOM SCRIPTS</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Brief Bio Section: Text-Focus Layout -->
+<section class="py-32 px-8">
+<div class="max-w-screen-lg mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+<div class="md:col-span-4">
+<h2 class="font-['Space_Grotesk'] text-sm uppercase tracking-[0.4em] text-secondary sticky top-32">Meine Philosophie</h2>
+</div>
+<div class="md:col-span-8">
+<div class="space-y-12">
+<p class="text-3xl font-light leading-snug text-white">
+                                "Technologie sollte kein Selbstzweck sein, sondern ein Werkzeug zur Skalierung von Visionen."
+                            </p>
+<div class="space-y-6 text-secondary leading-loose text-lg font-light">
+<p>
+                                    Mit über 8 Jahren Erfahrung in der digitalen Transformation verstehe ich ML-Solutions nicht als reines Entwicklungsstudio, sondern als strategischen Partner. Mein Fokus liegt darauf, komplexe Probleme in elegante, automatisierte Lösungen zu verwandeln.
+                                </p>
+<p>
+                                    In einer Welt, die sich immer schneller dreht, helfe ich meinen Klienten dabei, die richtigen Werkzeuge auszuwählen – sei es eine hochperformante Web-App oder eine KI-gesteuerte Prozessoptimierung. Jedes Projekt ist ein Unikat, gefertigt mit höchster Präzision und dem Blick für das Wesentliche.
+                                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section: The Spotlight -->
+<section class="py-24 px-8">
+<div class="max-w-screen-2xl mx-auto">
+<div class="bg-gradient-to-br from-surface-container-high to-surface-container-lowest rounded-lg p-12 md:p-24 text-center border border-outline-variant/10">
+<h2 class="text-4xl md:text-6xl font-black tracking-tighter text-white mb-8">Bereit für den nächsten Schritt?</h2>
+<p class="text-secondary text-lg mb-12 max-w-xl mx-auto">Lassen Sie uns gemeinsam besprechen, wie wir Ihre Vision mit modernen Technologien Realität werden lassen.</p>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<button class="bg-primary text-on-primary font-bold px-10 py-4 rounded-full text-lg hover:opacity-80 transition-all">
+                            Jetzt anfragen
+                        </button>
+<button class="border border-outline-variant text-white font-bold px-10 py-4 rounded-full text-lg hover:bg-white hover:text-black transition-all">
+                            Portfolio ansehen
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-neutral-950 w-full py-16 border-t border-neutral-800/20">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 w-full max-w-screen-2xl mx-auto">
+<div class="text-white font-bold mb-8 md:mb-0">ML-Solutions</div>
+<div class="flex gap-8 mb-8 md:mb-0">
+<a class="font-['JetBrains_Mono'] text-xs uppercase tracking-widest text-neutral-500 hover:text-white transition-colors" href="#">Impressum</a>
+<a class="font-['JetBrains_Mono'] text-xs uppercase tracking-widest text-neutral-500 hover:text-white transition-colors" href="#">Datenschutz</a>
+</div>
+<div class="font-['JetBrains_Mono'] text-xs uppercase tracking-widest text-neutral-400">
+                © 2024 ML-Solutions. Alle Rechte vorbehalten.
+            </div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,300 @@
+<html class="dark" lang="de"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;700;800&amp;family=JetBrains+Mono:wght@300;400;700&amp;family=Space+Grotesk:wght@300;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+          tailwind.config = {
+            darkMode: "class",
+            theme: {
+              extend: {
+                colors: {
+                  "primary-container": "#e2e2e2",
+                  "on-primary-container": "#636565",
+                  "on-primary": "#2f3131",
+                  "primary-fixed-dim": "#c6c6c7",
+                  "on-primary-fixed-variant": "#454747",
+                  "on-background": "#e5e2e1",
+                  "tertiary-fixed-dim": "#c8c6c5",
+                  "on-surface": "#e5e2e1",
+                  "tertiary-container": "#e5e2e1",
+                  "on-tertiary-fixed": "#1c1b1b",
+                  "tertiary": "#ffffff",
+                  "on-tertiary": "#313030",
+                  "primary-fixed": "#e2e2e2",
+                  "on-surface-variant": "#c4c7c8",
+                  "on-error": "#690005",
+                  "surface-container-lowest": "#0e0e0e",
+                  "on-secondary": "#2f3131",
+                  "on-error-container": "#ffdad6",
+                  "on-tertiary-container": "#656464",
+                  "error-container": "#93000a",
+                  "background": "#141313",
+                  "surface-tint": "#c6c6c7",
+                  "tertiary-fixed": "#e5e2e1",
+                  "on-primary-fixed": "#1a1c1c",
+                  "inverse-primary": "#5d5f5f",
+                  "on-secondary-fixed": "#1a1c1c",
+                  "on-secondary-container": "#b8b8b8",
+                  "surface-variant": "#353434",
+                  "inverse-surface": "#e5e2e1",
+                  "surface-container-high": "#2a2a2a",
+                  "outline": "#8e9192",
+                  "on-tertiary-fixed-variant": "#474746",
+                  "secondary-fixed-dim": "#c6c6c6",
+                  "surface-dim": "#141313",
+                  "secondary-container": "#484949",
+                  "error": "#ffb4ab",
+                  "surface-container-highest": "#353434",
+                  "primary": "#ffffff",
+                  "outline-variant": "#444748",
+                  "secondary-fixed": "#e3e2e2",
+                  "surface-container": "#201f1f",
+                  "surface-bright": "#3a3939",
+                  "on-secondary-fixed-variant": "#464747",
+                  "inverse-on-surface": "#313030",
+                  "surface": "#141313",
+                  "surface-container-low": "#1c1b1b",
+                  "secondary": "#c6c6c6"
+                },
+                fontFamily: {
+                  "headline": ["Manrope"],
+                  "body": ["Manrope"],
+                  "label": ["Space Grotesk"]
+                },
+                borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+              },
+            },
+          }
+    </script>
+<style>
+        body {
+            background-color: #141313;
+            color: #e5e2e1;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .monolith-gradient {
+            background: radial-gradient(circle at 50% 50%, #1c1b1b 0%, #141313 100%);
+        }
+    </style>
+</head>
+<body class="font-body selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-neutral-950/80 backdrop-blur-xl">
+<div class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black tracking-tighter text-white font-['Manrope']">
+            ML-Solutions
+        </div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-white font-bold border-b-2 border-white pb-1 font-['Manrope'] text-sm tracking-tighter" href="#">Leistungen</a>
+<a class="text-neutral-400 font-medium hover:text-white transition-colors font-['Manrope'] text-sm tracking-tighter" href="#">Über mich</a>
+<a class="text-neutral-400 font-medium hover:text-white transition-colors font-['Manrope'] text-sm tracking-tighter" href="#">FAQ</a>
+<a class="text-neutral-400 font-medium hover:text-white transition-colors font-['Manrope'] text-sm tracking-tighter" href="#">Kontakt</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-bold text-sm hover:opacity-80 transition-opacity active:scale-95 duration-200">
+            Projekt starten
+        </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen min-h-[700px] flex flex-col items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Dark architectural abstract background" class="w-full h-full object-cover opacity-40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy4PcEjgHLlqXKpjr1hx3K6Fau78eRKox80J1cG5LE8BxOWla3nr_AE-WdsJD_LnVvN1DkEQ7_kB1uPj6Jr77zctO0unpzMStqUpq83dgEppnk0UQzz89xJms7TvpfSvvfEIGZRzwZwDuBNr8yJ3QbBk6yUDMxIcumrJAJN7b3-btb_iFhGQDz7Ki_16lU4EZ-UeiVWI6lAsZY013ymz68XrAYtSpV2GpyFxPjzXwyv0kUcbnhue0O-o0MH5iOJDkgWCWoAr32Lw"/>
+<div class="absolute inset-0 bg-neutral-950/60"></div>
+</div>
+<!-- Animated Background shapes -->
+<div class="absolute inset-0 opacity-20 pointer-events-none z-10">
+<div class="absolute top-[10%] left-[20%] w-[40rem] h-[40rem] bg-surface-container-highest rounded-full blur-[120px] mix-blend-screen"></div>
+<div class="absolute bottom-[10%] right-[10%] w-[35rem] h-[35rem] bg-surface-container-high rounded-full blur-[100px] mix-blend-screen"></div>
+</div>
+<div class="relative z-20 max-w-6xl mx-auto px-8 text-center">
+<div class="inline-block mb-6 px-4 py-1 rounded-full bg-surface-container-high border border-outline-variant/20">
+<span class="font-label text-[10px] uppercase tracking-[0.3em] text-secondary">Digital Excellence Portfolio 2024</span>
+</div>
+<h1 class="font-headline text-5xl md:text-8xl font-extrabold tracking-tighter leading-[0.9] mb-8 text-white">
+                Premium Webdesign<br/>KI &amp; Automatisierung
+            </h1>
+<p class="max-w-2xl mx-auto text-secondary text-lg md:text-xl font-light leading-relaxed mb-12">
+                Wir erschaffen digitale Ökosysteme, die Ästhetik mit künstlicher Intelligenz vereinen. Premium Websites für Marken, die den Standard von morgen setzen.
+            </p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<button class="w-full md:w-auto px-10 py-4 bg-primary text-on-primary rounded-full font-bold tracking-tight hover:opacity-90 transition-all">
+                    Projekt starten
+                </button>
+<button class="w-full md:w-auto px-10 py-4 border border-outline-variant text-white rounded-full font-bold tracking-tight hover:bg-surface-container transition-all">
+                    Leistungen ansehen
+                </button>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-40 z-20">
+<span class="font-label text-[10px] uppercase tracking-widest text-secondary">Scroll</span>
+<div class="w-[1px] h-12 bg-gradient-to-b from-primary to-transparent"></div>
+</div>
+</section>
+<!-- Unser Prozess (Timeline) Section -->
+<section class="py-32 px-8 bg-surface-container-lowest relative overflow-hidden">
+<div class="max-w-screen-xl mx-auto">
+<div class="mb-20 text-center">
+<span class="font-label text-xs uppercase tracking-[0.4em] text-outline mb-4 block">Workforce Workflow</span>
+<h2 class="font-headline text-4xl md:text-6xl font-bold tracking-tighter text-white">Unser Prozess</h2>
+</div>
+<div class="relative">
+<!-- Vertical Line -->
+<div class="absolute left-1/2 top-0 bottom-0 w-px bg-outline-variant/30 hidden md:block"></div>
+<div class="space-y-24 md:space-y-0">
+<!-- Step 1 -->
+<div class="relative md:flex items-center justify-between">
+<div class="md:w-5/12 text-right hidden md:block">
+<span class="font-['JetBrains_Mono'] text-4xl text-surface-variant/30">01</span>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-primary border-4 border-background z-10 hidden md:block"></div>
+<div class="md:w-5/12 bg-surface-container-low p-8 rounded-2xl border border-outline-variant/10 hover:border-outline-variant/30 transition-colors">
+<span class="md:hidden font-['JetBrains_Mono'] text-xs text-outline mb-2 block">01</span>
+<h3 class="text-xl font-bold text-white mb-2">Erstkontakt &amp; Vision</h3>
+<p class="text-secondary text-sm font-light">Wir besprechen Ihre Ziele, Herausforderungen und die Vision Ihres Projekts in einem kostenlosen Erstgespräch.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative md:flex items-center justify-between md:flex-row-reverse">
+<div class="md:w-5/12 text-left hidden md:block">
+<span class="font-['JetBrains_Mono'] text-4xl text-surface-variant/30">02</span>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-primary border-4 border-background z-10 hidden md:block"></div>
+<div class="md:w-5/12 bg-surface-container-low p-8 rounded-2xl border border-outline-variant/10 hover:border-outline-variant/30 transition-colors">
+<span class="md:hidden font-['JetBrains_Mono'] text-xs text-outline mb-2 block">02</span>
+<h3 class="text-xl font-bold text-white mb-2">Konzeption &amp; Strategie</h3>
+<p class="text-secondary text-sm font-light">Erstellung eines detaillierten Blueprints inklusive UI/UX-Konzept und technologischer Roadmap.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative md:flex items-center justify-between">
+<div class="md:w-5/12 text-right hidden md:block">
+<span class="font-['JetBrains_Mono'] text-4xl text-surface-variant/30">03</span>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-primary border-4 border-background z-10 hidden md:block"></div>
+<div class="md:w-5/12 bg-surface-container-low p-8 rounded-2xl border border-outline-variant/10 hover:border-outline-variant/30 transition-colors">
+<span class="md:hidden font-['JetBrains_Mono'] text-xs text-outline mb-2 block">03</span>
+<h3 class="text-xl font-bold text-white mb-2">Design &amp; Entwicklung</h3>
+<p class="text-secondary text-sm font-light">Iterative Umsetzung Ihrer Website mit Fokus auf Performance, KI-Features und Nutzererlebnis.</p>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="relative md:flex items-center justify-between md:flex-row-reverse">
+<div class="md:w-5/12 text-left hidden md:block">
+<span class="font-['JetBrains_Mono'] text-4xl text-surface-variant/30">04</span>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-primary border-4 border-background z-10 hidden md:block"></div>
+<div class="md:w-5/12 bg-surface-container-low p-8 rounded-2xl border border-outline-variant/10 hover:border-outline-variant/30 transition-colors">
+<span class="md:hidden font-['JetBrains_Mono'] text-xs text-outline mb-2 block">04</span>
+<h3 class="text-xl font-bold text-white mb-2">Deployment &amp; Support</h3>
+<p class="text-secondary text-sm font-light">Reibungsloser Go-Live und kontinuierliche Optimierung für langanhaltenden digitalen Erfolg.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Ihre Vorteile (Bento Box) Section -->
+<section class="py-32 px-8 bg-background relative overflow-hidden">
+<div class="max-w-screen-2xl mx-auto">
+<div class="mb-16">
+<span class="font-label text-xs uppercase tracking-[0.4em] text-outline mb-4 block">Added Value</span>
+<h2 class="font-headline text-4xl md:text-6xl font-bold tracking-tighter text-white">Ihre Vorteile</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-4 h-auto md:h-[600px]">
+<!-- Card 1: Efficiency (Large) -->
+<div class="md:col-span-2 md:row-span-2 bg-surface-container-low p-10 rounded-3xl border border-outline-variant/10 group flex flex-col justify-between overflow-hidden relative">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">bolt</span>
+<h3 class="text-3xl font-bold text-white mb-4">Höchste Effizienz</h3>
+<p class="text-on-surface-variant text-lg font-light leading-relaxed max-w-sm">
+                            Durch KI-gestützte Workflows und modernste Automatisierung reduzieren wir Entwicklungszeiten und Fehlerquellen auf ein Minimum.
+                        </p>
+</div>
+<div class="absolute bottom-0 right-0 p-8 opacity-10 group-hover:scale-110 transition-transform duration-700">
+<span class="material-symbols-outlined text-[160px]">precision_manufacturing</span>
+</div>
+</div>
+<!-- Card 2: ROI (Standard) -->
+<div class="md:col-span-2 md:row-span-1 bg-surface-container p-8 rounded-3xl border border-outline-variant/10 flex items-center gap-8 group">
+<div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary">trending_up</span>
+</div>
+<div>
+<h3 class="text-xl font-bold text-white mb-1">Maximaler ROI</h3>
+<p class="text-on-surface-variant text-sm font-light">Digitale Lösungen, die nicht nur gut aussehen, sondern messbare Ergebnisse für Ihr Business liefern.</p>
+</div>
+</div>
+<!-- Card 3: Modern Design -->
+<div class="md:col-span-1 md:row-span-1 bg-surface-container-high p-8 rounded-3xl border border-outline-variant/10 flex flex-col justify-between group">
+<span class="material-symbols-outlined text-outline group-hover:text-white transition-colors">auto_awesome</span>
+<div>
+<h3 class="text-lg font-bold text-white mb-1">Modern Design</h3>
+<p class="text-on-surface-variant text-xs font-light">Zeitlose Ästhetik trifft auf State-of-the-art UI/UX.</p>
+</div>
+</div>
+<!-- Card 4: Scalability -->
+<div class="md:col-span-1 md:row-span-1 bg-surface-container p-8 rounded-3xl border border-outline-variant/10 flex flex-col justify-between group">
+<span class="material-symbols-outlined text-outline group-hover:text-white transition-colors">layers</span>
+<div>
+<h3 class="text-lg font-bold text-white mb-1">Skalierbarkeit</h3>
+<p class="text-on-surface-variant text-xs font-light">Ihre Website wächst modular mit den Anforderungen Ihres Unternehmens.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Content Section / CTA -->
+<section class="py-32 bg-background border-t border-outline-variant/10 relative overflow-hidden" id="kontakt">
+<div class="absolute inset-0 z-0 opacity-20 pointer-events-none">
+<img alt="Minimalist architectural background" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC33m3pAGOs2mRvKRWNjY50XUq-ge5iPU3uiMN3OSmJtaqcWvm_tDQulRJ_ltOM2k2KSpPuqLg2pIh7gBWdEqX0oMh1HE72WIN7piRF-D7zDjQLAH_ybAp-sfUfMF3I0S4510-tf3OCPmWV0Yj3GQe11ay1ZDLXLMC2m9-SbWUegjJg3IMWQW_trp_V6K6ugEc1cRmiNCgbZXT1Dia9-QSz4pJWnlFPyLWFzsl0ls_W6QZthUNGMkhx5Cb3FpBQPXFUhakN8EPpvw"/>
+</div>
+<div class="max-w-screen-xl mx-auto px-8 text-center relative z-10">
+<div class="mb-8">
+<span class="font-label text-xs uppercase tracking-[0.4em] text-outline">Next Step</span>
+</div>
+<h2 class="font-headline text-5xl md:text-7xl font-extrabold tracking-tighter text-white mb-8">
+                Bereit für den<br/>nächsten Schritt?
+            </h2>
+<p class="max-w-xl mx-auto text-secondary text-lg font-light leading-relaxed mb-12">
+                Lassen Sie uns gemeinsam besprechen, wie wir Ihre digitale Präsenz auf das nächste Level heben können. Unverbindlich und fokussiert auf Ihre Ziele.
+            </p>
+<div class="flex justify-center">
+<a class="inline-flex items-center gap-4 px-12 py-5 bg-white text-on-primary-fixed rounded-full font-bold text-lg hover:scale-105 transition-transform duration-300 group" href="#">
+                    Gespräch buchen
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 border-t border-neutral-800/20 bg-neutral-950">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 w-full gap-8">
+<div class="flex flex-col items-center md:items-start">
+<div class="text-white font-bold mb-2">ML-Solutions</div>
+<div class="font-['JetBrains_Mono'] text-xs uppercase tracking-widest text-neutral-400">
+                © 2024 ML-Solutions. Alle Rechte vorbehalten.
+            </div>
+</div>
+<div class="flex gap-12">
+<a class="font-['JetBrains_Mono'] text-xs uppercase tracking-widest text-neutral-500 hover:text-white transition-colors" href="#">Datenschutz</a>
+<a class="font-['JetBrains_Mono'] text-xs uppercase tracking-widest text-neutral-500 hover:text-white transition-colors" href="#">Impressum</a>
+</div>
+<div class="flex gap-6">
+<a class="text-neutral-500 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="text-neutral-500 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>
